@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T21:53:31+01:00",
+ "actualizado": "2026-11-30T22:24:19+01:00",
  "sorteos": [
   {
    "id": "primitiva_2026-11-30",
@@ -22,19 +22,19 @@
    "premios": {
     "especial": null,
     "1": null,
-    "2": null,
-    "3": null,
-    "4": null,
-    "5": null,
-    "R": null
+    "2": 36325.97,
+    "3": 1548.78,
+    "4": 45.6,
+    "5": 8.0,
+    "R": 1.0
    },
    "premiosNumericos": [],
    "acumulables": true,
    "precioDecimo": null,
-   "completo": false,
+   "completo": true,
    "notas": "",
    "fuente": "https://www.loteriasyapuestas.es/es/resultados",
-   "actualizado": "2026-11-30T21:53:27+01:00"
+   "actualizado": "2026-11-30T22:24:14+01:00"
   },
   {
    "id": "primitiva_2026-11-28",
