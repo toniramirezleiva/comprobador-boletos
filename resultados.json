@@ -1,6 +1,49 @@
 {
- "actualizado": "2026-12-03T22:20:53+01:00",
+ "actualizado": "2026-12-05T02:19:04+01:00",
  "sorteos": [
+  {
+   "id": "euromillones_2026-12-04",
+   "juego": "euromillones",
+   "fecha": "2026-12-04",
+   "titulo": "Sorteo 97",
+   "numeros": [
+    2,
+    10,
+    16,
+    36,
+    50
+   ],
+   "estrellas": [
+    9,
+    10
+   ],
+   "complementario": null,
+   "reintegro": null,
+   "joker": null,
+   "millon": "HTW18859",
+   "premios": {
+    "5+2": null,
+    "5+1": 275327.28,
+    "5": 25739.41,
+    "4+2": 2166.81,
+    "4+1": 134.02,
+    "3+2": 80.1,
+    "4": 46.51,
+    "2+2": 18.25,
+    "3+1": 12.57,
+    "3": 10.37,
+    "1+2": 8.62,
+    "2+1": 5.97,
+    "2": 4.21
+   },
+   "premiosNumericos": [],
+   "acumulables": true,
+   "precioDecimo": null,
+   "completo": true,
+   "notas": "Importes por acertante en España. 5+2: bote o sin acertantes.",
+   "fuente": "https://www.loteriasyapuestas.es/es/resultados",
+   "actualizado": "2026-12-05T02:19:01+01:00"
+  },
   {
    "id": "primitiva_2026-12-03",
    "juego": "primitiva",
