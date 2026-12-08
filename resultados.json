@@ -1,6 +1,49 @@
 {
- "actualizado": "2026-12-07T22:17:13+01:00",
+ "actualizado": "2026-12-08T21:32:23+01:00",
  "sorteos": [
+  {
+   "id": "euromillones_2026-12-08",
+   "juego": "euromillones",
+   "fecha": "2026-12-08",
+   "titulo": "Sorteo 98",
+   "numeros": [
+    11,
+    22,
+    24,
+    26,
+    36
+   ],
+   "estrellas": [
+    5,
+    8
+   ],
+   "complementario": null,
+   "reintegro": null,
+   "joker": null,
+   "millon": "HZX30830",
+   "premios": {
+    "5+2": null,
+    "5+1": null,
+    "5": null,
+    "4+2": null,
+    "4+1": null,
+    "3+2": null,
+    "4": null,
+    "2+2": null,
+    "3+1": null,
+    "3": null,
+    "1+2": null,
+    "2+1": null,
+    "2": null
+   },
+   "premiosNumericos": [],
+   "acumulables": true,
+   "precioDecimo": null,
+   "completo": false,
+   "notas": "Importes por acertante en España. 5+2: bote o sin acertantes.",
+   "fuente": "https://www.loteriasyapuestas.es/es/resultados",
+   "actualizado": "2026-12-08T21:32:18+01:00"
+  },
   {
    "id": "primitiva_2026-12-07",
    "juego": "primitiva",
