@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T21:32:23+01:00",
+ "actualizado": "2026-12-08T22:21:42+01:00",
  "sorteos": [
   {
    "id": "euromillones_2026-12-08",
@@ -23,26 +23,26 @@
    "millon": "HZX30830",
    "premios": {
     "5+2": null,
-    "5+1": null,
-    "5": null,
-    "4+2": null,
-    "4+1": null,
-    "3+2": null,
-    "4": null,
-    "2+2": null,
-    "3+1": null,
-    "3": null,
-    "1+2": null,
-    "2+1": null,
-    "2": null
+    "5+1": 121726.45,
+    "5": 18966.32,
+    "4+2": 966.69,
+    "4+1": 104.86,
+    "3+2": 41.28,
+    "4": 36.88,
+    "2+2": 10.02,
+    "3+1": 10.2,
+    "3": 9.07,
+    "1+2": 5.05,
+    "2+1": 5.16,
+    "2": 3.92
    },
    "premiosNumericos": [],
    "acumulables": true,
    "precioDecimo": null,
-   "completo": false,
+   "completo": true,
    "notas": "Importes por acertante en España. 5+2: bote o sin acertantes.",
    "fuente": "https://www.loteriasyapuestas.es/es/resultados",
-   "actualizado": "2026-12-08T21:32:18+01:00"
+   "actualizado": "2026-12-08T22:21:37+01:00"
   },
   {
    "id": "primitiva_2026-12-07",
