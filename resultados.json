@@ -1,6 +1,49 @@
 {
- "actualizado": "2026-12-11T01:34:42+01:00",
+ "actualizado": "2026-12-12T01:46:23+01:00",
  "sorteos": [
+  {
+   "id": "euromillones_2026-12-11",
+   "juego": "euromillones",
+   "fecha": "2026-12-11",
+   "titulo": "Sorteo 99",
+   "numeros": [
+    22,
+    25,
+    32,
+    37,
+    39
+   ],
+   "estrellas": [
+    3,
+    4
+   ],
+   "complementario": null,
+   "reintegro": null,
+   "joker": null,
+   "millon": "JFG74726",
+   "premios": {
+    "5+2": 157606502.0,
+    "5+1": 246297.05,
+    "5": 46050.94,
+    "4+2": 1494.14,
+    "4+1": 134.26,
+    "3+2": 67.5,
+    "4": 48.66,
+    "2+2": 16.03,
+    "3+1": 12.3,
+    "3": 10.9,
+    "1+2": 7.34,
+    "2+1": 5.69,
+    "2": 4.41
+   },
+   "premiosNumericos": [],
+   "acumulables": true,
+   "precioDecimo": null,
+   "completo": true,
+   "notas": "Importes por acertante en España.",
+   "fuente": "https://www.loteriasyapuestas.es/es/resultados",
+   "actualizado": "2026-12-12T01:46:19+01:00"
+  },
   {
    "id": "primitiva_2026-12-10",
    "juego": "primitiva",
