@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-12T01:46:23+01:00",
+ "actualizado": "2026-12-12T23:12:49+01:00",
  "sorteos": [
+  {
+   "id": "primitiva_2026-12-12",
+   "juego": "primitiva",
+   "fecha": "2026-12-12",
+   "titulo": "",
+   "numeros": [
+    6,
+    32,
+    36,
+    37,
+    42,
+    45
+   ],
+   "estrellas": [],
+   "complementario": 40,
+   "reintegro": 2,
+   "joker": "8153095",
+   "millon": null,
+   "premios": {
+    "especial": null,
+    "1": 621636.23,
+    "2": 201611.75,
+    "3": 2887.67,
+    "4": 68.86,
+    "5": 8.0,
+    "R": 1.0
+   },
+   "premiosNumericos": [],
+   "acumulables": true,
+   "precioDecimo": null,
+   "completo": true,
+   "notas": "",
+   "fuente": "https://www.loteriasyapuestas.es/es/resultados",
+   "actualizado": "2026-12-12T23:12:44+01:00"
+  },
   {
    "id": "euromillones_2026-12-11",
    "juego": "euromillones",
