@@ -1,6 +1,49 @@
 {
- "actualizado": "2026-12-18T01:46:55+01:00",
+ "actualizado": "2026-12-18T23:23:50+01:00",
  "sorteos": [
+  {
+   "id": "euromillones_2026-12-18",
+   "juego": "euromillones",
+   "fecha": "2026-12-18",
+   "titulo": "Sorteo 101",
+   "numeros": [
+    34,
+    36,
+    42,
+    44,
+    48
+   ],
+   "estrellas": [
+    2,
+    6
+   ],
+   "complementario": null,
+   "reintegro": null,
+   "joker": null,
+   "millon": "JGT50767",
+   "premios": {
+    "5+2": null,
+    "5+1": 319812.13,
+    "5": 18686.34,
+    "4+2": 1410.99,
+    "4+1": 152.35,
+    "3+2": 62.41,
+    "4": 44.78,
+    "2+2": 14.14,
+    "3+1": 13.45,
+    "3": 11.65,
+    "1+2": 6.63,
+    "2+1": 6.09,
+    "2": 4.73
+   },
+   "premiosNumericos": [],
+   "acumulables": true,
+   "precioDecimo": null,
+   "completo": true,
+   "notas": "Importes por acertante en España. 5+2: bote o sin acertantes.",
+   "fuente": "https://www.loteriasyapuestas.es/es/resultados",
+   "actualizado": "2026-12-18T23:23:45+01:00"
+  },
   {
    "id": "primitiva_2026-12-17",
    "juego": "primitiva",
